@@ -1,0 +1,253 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		55113ADA39D106C4CA0398DD /* BrewBoxApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BBEE1066F053BB912F3B2C0 /* BrewBoxApp.swift */; };
+		72B2E5B7764BF674EA6E3538 /* CartStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B854C8D67BFCE1044340C3F6 /* CartStore.swift */; };
+		3916F31CF6598882B4BE1678 /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E288E98D2873DC3DF9DAF731 /* CartView.swift */; };
+		420FA760DE30360EF820E556 /* CheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 919DC17657342A936D7843CE /* CheckoutView.swift */; };
+		85C7B6672195C96B5C3C56E0 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBB39A6C7611DF772E4718CC /* Models.swift */; };
+		89C57BD25CE149B282D9391E /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DF6AB1922052E691932D787 /* ProductDetailView.swift */; };
+		F19913867B8D963CAC067742 /* ProductListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AFAC261DD58177D7DB29CB5 /* ProductListView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		091B9C89C84CC2621A27D143 /* BrewBox.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrewBox.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC7A925406ACA4570256873E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8BBEE1066F053BB912F3B2C0 /* BrewBoxApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrewBoxApp.swift; sourceTree = "<group>"; };
+		B854C8D67BFCE1044340C3F6 /* CartStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartStore.swift; sourceTree = "<group>"; };
+		E288E98D2873DC3DF9DAF731 /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		919DC17657342A936D7843CE /* CheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutView.swift; sourceTree = "<group>"; };
+		CBB39A6C7611DF772E4718CC /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		0DF6AB1922052E691932D787 /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		1AFAC261DD58177D7DB29CB5 /* ProductListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1210F4F3BE966C7732129F4F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FE9E95108EB21EAFFEFF7B8A = {
+			isa = PBXGroup;
+			children = (
+				C24AD9BAD5A5FA4A08EDE5C2 /* Sources */,
+				01EB6B67F52F5C99D073EC0B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C24AD9BAD5A5FA4A08EDE5C2 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8BBEE1066F053BB912F3B2C0 /* BrewBoxApp.swift */,
+				B854C8D67BFCE1044340C3F6 /* CartStore.swift */,
+				E288E98D2873DC3DF9DAF731 /* CartView.swift */,
+				919DC17657342A936D7843CE /* CheckoutView.swift */,
+				CBB39A6C7611DF772E4718CC /* Models.swift */,
+				0DF6AB1922052E691932D787 /* ProductDetailView.swift */,
+				1AFAC261DD58177D7DB29CB5 /* ProductListView.swift */,
+				CC7A925406ACA4570256873E /* Info.plist */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		01EB6B67F52F5C99D073EC0B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				091B9C89C84CC2621A27D143 /* BrewBox.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE6DB360538A4D3C4697A6F9 /* BrewBox */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF7259B0DCBBE475EAB9296F;
+			buildPhases = (
+				7B5558CDDF0F1DC58D313418 /* Sources */,
+				1210F4F3BE966C7732129F4F /* Frameworks */,
+				38F3787AD5FF3C431B2D3F07 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BrewBox;
+			packageProductDependencies = (
+			);
+			productName = BrewBox;
+			productReference = 091B9C89C84CC2621A27D143 /* BrewBox.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					EE6DB360538A4D3C4697A6F9 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 757D19E72591453AC5C4BDEC;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE9E95108EB21EAFFEFF7B8A;
+			productRefGroup = 01EB6B67F52F5C99D073EC0B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE6DB360538A4D3C4697A6F9 /* BrewBox */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		38F3787AD5FF3C431B2D3F07 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7B5558CDDF0F1DC58D313418 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55113ADA39D106C4CA0398DD /* BrewBoxApp.swift in Sources */,
+				72B2E5B7764BF674EA6E3538 /* CartStore.swift in Sources */,
+				3916F31CF6598882B4BE1678 /* CartView.swift in Sources */,
+				420FA760DE30360EF820E556 /* CheckoutView.swift in Sources */,
+				85C7B6672195C96B5C3C56E0 /* Models.swift in Sources */,
+				89C57BD25CE149B282D9391E /* ProductDetailView.swift in Sources */,
+				F19913867B8D963CAC067742 /* ProductListView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B87B78E11F218E75933F6114 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				MTL_FAST_MATH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1EFB126B1B6CDB93D361BDC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				MTL_FAST_MATH = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ED0B6BD280B2B9B7A1F81D7F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Info.plist;
+				MARKETING_VERSION = 1.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.switchpilot.brewbox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		24E1A03438014D4825DE6843 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sources/Info.plist;
+				MARKETING_VERSION = 1.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.switchpilot.brewbox;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		757D19E72591453AC5C4BDEC /* Build configuration list for PBXProject "BrewBox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B87B78E11F218E75933F6114 /* Debug */,
+				A1EFB126B1B6CDB93D361BDC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF7259B0DCBBE475EAB9296F /* Build configuration list for PBXNativeTarget "BrewBox" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED0B6BD280B2B9B7A1F81D7F /* Debug */,
+				24E1A03438014D4825DE6843 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
